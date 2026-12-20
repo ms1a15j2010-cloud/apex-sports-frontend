@@ -83,29 +83,14 @@ const articles = [
       "Learn what a free kick is, the difference between direct and indirect free kicks, and how free kicks are taken during a match.",
   },
   {
-    title: "What Is a Corner Kick in Football?",
-    href: "/articles/what-is-a-corner-kick-in-football",
+    title: "Football Restarts and Offside Explained",
+    href: "/articles/football-restarts-and-offside-explained",
     description:
-      "Learn when a corner kick is awarded, how it is taken, and why corners can create important attacking opportunities.",
+      "How throw-ins, goal kicks and corner kicks work, and how the offside rule is applied, with worked examples.",
   },
-  {
-    title: "What Is Offside in Football?",
-    href: "/articles/what-is-offside-in-football",
-    description:
-      "Learn the basic offside rule, when a player is considered offside, and how offside decisions affect attacking plays.",
-  },
-  {
-    title: "What Is a Goal Kick in Football?",
-    href: "/articles/what-is-a-goal-kick-in-football",
-    description:
-      "Learn when a goal kick is awarded, how it is taken, and how it differs from a corner kick and other restarts.",
-  },
-  {
-    title: "What Is a Throw-In in Football?",
-    href: "/articles/what-is-a-throw-in-in-football",
-    description:
-      "Learn when a throw-in is awarded, how players must take it, and the basic rules governing this common restart.",
-  },
+  
+  
+  
   {
     title: "What Is Handball in Football?",
     href: "/articles/what-is-handball-in-football",
@@ -312,7 +297,7 @@ export default function ArticlesPage() {
             <span className="mt-3 inline-block text-sm font-semibold text-green-500">Explore guides →</span>
           </Link>
 
-          <Link href="/articles/what-is-offside-in-football" className="rounded-xl border border-gray-800 bg-gray-900/50 p-4 no-underline transition hover:border-green-500">
+          <Link href="/articles/football-restarts-and-offside-explained" className="rounded-xl border border-gray-800 bg-gray-900/50 p-4 no-underline transition hover:border-green-500">
             <h3 className="font-bold text-white">Match Rules</h3>
             <p className="mt-1 text-sm leading-6 text-slate-400">
               Offside, handball, cards and restarts.

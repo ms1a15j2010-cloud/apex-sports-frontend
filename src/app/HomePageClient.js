@@ -514,16 +514,15 @@ export default function HomePage({ initialData }) {
             </a>
 
             <a
-              href="/articles/what-is-offside-in-football"
+              href="/articles/football-restarts-and-offside-explained"
               className="rounded-xl border border-slate-800 bg-slate-950 p-5 transition hover:border-green-500"
             >
               <h3 className="mb-2 font-semibold text-white">
-                What Is Offside in Football?
+                Football Restarts and Offside Explained
               </h3>
 
               <p className="text-sm leading-6 text-slate-400">
-                Learn the basic offside rule and how offside
-                decisions affect attacking plays.
+                Learn how throw-ins, goal kicks, corners and the offside rule work.
               </p>
             </a>
 
