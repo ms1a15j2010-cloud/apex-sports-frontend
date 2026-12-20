@@ -38,6 +38,18 @@ const nextConfig = {
       },
     ];
   },
+    async redirects() {
+    return [
+      "what-is-offside-in-football",
+      "what-is-a-corner-kick-in-football",
+      "what-is-a-goal-kick-in-football",
+      "what-is-a-throw-in-in-football",
+    ].map((slug) => ({
+      source: `/articles/${slug}`,
+      destination: "/articles/football-restarts-and-offside-explained",
+      permanent: true,
+    }));
+  },
 };
 
 export default nextConfig;
