@@ -70,17 +70,12 @@ const articles = [
     description:
       "Learn what a hat-trick means in football, how three-goal performances are recorded, and how hat-tricks differ from other scoring achievements.",
   },
+  
   {
-    title: "What Is a Penalty Kick in Football?",
-    href: "/articles/what-is-a-penalty-kick-in-football",
+    title: "Football Fouls, Cards, Free Kicks and Penalties Explained",
+    href: "/articles/football-fouls-cards-and-penalties-explained",
     description:
-      "Learn when a penalty kick is awarded, how the penalty is taken, and what can happen during a football penalty.",
-  },
-  {
-    title: "What Is a Free Kick in Football?",
-    href: "/articles/what-is-a-free-kick-in-football",
-    description:
-      "Learn what a free kick is, the difference between direct and indirect free kicks, and how free kicks are taken during a match.",
+      "How fouls are judged, when yellow and red cards are shown, how direct and indirect free kicks differ, and how penalties work.",
   },
   {
     title: "Football Restarts and Offside Explained",
@@ -91,24 +86,9 @@ const articles = [
   
   
   
-  {
-    title: "What Is Handball in Football?",
-    href: "/articles/what-is-handball-in-football",
-    description:
-      "Learn the basic handball rule in football, why referees may award a free kick or penalty, and how handball decisions are made.",
-  },
-  {
-    title: "What Is a Yellow Card in Football?",
-    href: "/articles/what-is-a-yellow-card-in-football",
-    description:
-      "Learn what a yellow card means, why players receive cautions, and how yellow-card accumulation can affect players and matches.",
-  },
-  {
-    title: "What Is a Red Card in Football?",
-    href: "/articles/what-is-a-red-card-in-football",
-    description:
-      "Learn what a red card means, why a player can be sent off, and what happens to a team after a dismissal.",
-  },
+  
+  
+  
   {
     title: "What Is a Substitution in Football?",
     href: "/articles/what-is-a-substitution-in-football",
