@@ -106,10 +106,14 @@ export default async function LeaguePage({
   const data = await getLeagueData(id);
 
   if (!data?.success || !data?.league) {
-    notFound();
+    if (id?.toLowerCase() !== "epl") notFound();
   }
 
-  const league = data.league;
+  const league = data?.league || {
+    name: "Premier League",
+    country: "England",
+    logo: "https://crests.football-data.org/PL.png",
+  };
 
   const leagueName =
     typeof league.name === "string"
@@ -138,7 +142,7 @@ export default async function LeaguePage({
       : null;
 
   const season =
-    data.season ||
+    data?.season ||
     league.season ||
     CURRENT_SEASON;
 
