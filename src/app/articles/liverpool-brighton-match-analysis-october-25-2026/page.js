@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 export const metadata = {
+  robots: { index: false, follow: true },
   title: "Liverpool 2-0 Brighton: Match Analysis | Apex Sports",
   description: "A statistical review of Liverpool's 2-0 Premier League win over Brighton on 25 October 2026, including possession, shots and finishing.",
   alternates: { canonical: "https://apex-sports-frontend.vercel.app/articles/liverpool-brighton-match-analysis-october-25-2026" },

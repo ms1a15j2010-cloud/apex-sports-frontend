@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 export const metadata = {
+  robots: { index: false, follow: true },
   title: "Manchester United 0-3 Bournemouth: Match Analysis | Apex Sports",
   description: "Review Bournemouth's 3-0 win at Manchester United on 25 October 2026, including the first-half goals, possession and expected goals.",
   alternates: { canonical: "https://apex-sports-frontend.vercel.app/articles/manchester-united-bournemouth-match-analysis-october-25-2026" },
