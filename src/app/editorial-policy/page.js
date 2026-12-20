@@ -1,93 +1,113 @@
 import Link from "next/link";
 
+const EMAIL = "apexsports.contact1@gmail.com";
+const canonical = "https://apex-sports-frontend.vercel.app/editorial-policy";
+
 export const metadata = {
-  title: "Editorial Policy & Data Standards | Apex Sports",
+  title: "Editorial Policy | How Apex Sports Writes, Checks and Corrects Articles",
   description:
-    "Learn how Apex Sports prepares football guides and match analysis, checks statistics, cites sources and handles corrections.",
-  alternates: {
-    canonical: "https://apex-sports-frontend.vercel.app/editorial-policy",
-  },
+    "How Apex Sports sources its facts, checks match reports and rule explanations, labels data, handles corrections and keeps advertising separate from editorial content.",
+  alternates: { canonical },
 };
+
+const sections = [
+  [
+    "Purpose",
+    [
+      "Apex Sports exists to help football fans follow the game and understand it. Articles and guides should be accurate, clearly explained and honest about what the evidence can and cannot show.",
+    ],
+  ],
+  [
+    "Who writes and edits",
+    [
+      "Articles and guides are written and edited by Muhammad Shahbaz, who is responsible for what is published on the site. Drafting tools, including AI assistants, may be used to help structure and draft text. Every article is read, edited and fact-checked by a person before it is published, and responsibility for its content stays with the publisher.",
+    ],
+  ],
+  [
+    "How match reports are checked",
+    [
+      "Scores, scorers, dates and match events are checked against official sources, such as the competition organiser, the league or the clubs involved, before a report is published. Each match review lists its sources at the foot of the page.",
+      "Statistics such as possession, shots and expected goals vary between providers because definitions and models differ. When we quote them we name the provider, and we say when figures are estimates rather than facts.",
+    ],
+  ],
+  [
+    "How rule explanations are checked",
+    [
+      "Guides to the rules are written in plain language and checked against the Laws of the Game published by IFAB. They are explanations, not the rulebook. Each guide shows the date it was last reviewed and links to the official source. Competition rules can differ from the Laws, and the Laws change from season to season, so guides are reviewed when changes are published.",
+    ],
+  ],
+  [
+    "Live data pages",
+    [
+      "Scores, fixtures, results, standings and player statistics on the data pages are supplied automatically by football-data.org and are not edited by hand. They can be delayed or contain errors. If a figure looks wrong, please tell us.",
+    ],
+  ],
+  [
+    "Corrections",
+    [
+      "If we get something wrong, we correct it. Factual errors are fixed as soon as they are verified, and for significant corrections we add a short note to the article saying what changed. To report an error, email the page address and a description of the problem to the address below. We do not remove articles to hide mistakes.",
+    ],
+  ],
+  [
+    "Independence and advertising",
+    [
+      "Apex Sports is not affiliated with any club, league or governing body, and coverage is not influenced by them. Where advertising is shown, it is kept separate from editorial content and does not affect what we write. We do not publish betting tips or accept payment to cover a team, player or product.",
+    ],
+  ],
+];
 
 export default function EditorialPolicyPage() {
   return (
-    <main className="mx-auto max-w-[950px] px-5 py-10 text-white sm:px-6 lg:px-8">
-      <header className="mb-10">
-        <p className="mb-2 text-xs font-extrabold uppercase tracking-[1.2px] text-green-500">
-          Apex Sports standards
-        </p>
-        <h1 className="text-[clamp(30px,5vw,46px)] font-extrabold leading-tight">
-          Editorial Policy &amp; Data Standards
+    <main className="mx-auto max-w-[900px] px-5 py-10 text-white sm:px-6 lg:px-8">
+      <article>
+        <h1 className="text-[clamp(30px,5vw,44px)] font-extrabold leading-tight">
+          Editorial Policy
         </h1>
-        <p className="mt-4 max-w-3xl text-base leading-7 text-slate-300">
-          Apex Sports publishes football information and explanatory guides to help readers
-          understand matches, competitions and statistics. Accuracy, clear sourcing and
-          honest limits matter more than publishing a claim we cannot verify.
+        <p className="mt-5 text-lg leading-8 text-slate-300">
+          This page explains how Apex Sports writes, checks and corrects what
+          it publishes.
         </p>
-      </header>
+        <p className="mt-3 text-sm text-slate-400">Last updated 20 December 2026</p>
 
-      <div className="space-y-6 text-[16px] leading-8 text-slate-300">
-        <section className="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 sm:p-8">
-          <h2 className="mb-3 text-2xl font-extrabold text-white">What we publish</h2>
-          <p>
-            Our coverage includes fixture and result information, competition tables,
-            player statistics, football explainers and selected match analysis. Live scores
-            and statistical pages are data-led services; they are different from editorial
-            articles, which should explain context rather than merely repeat a score or table.
-          </p>
-        </section>
+        <div className="mt-10 space-y-10 text-[16px] leading-8 text-slate-300">
+          {sections.map(([heading, paragraphs]) => (
+            <section key={heading}>
+              <h2 className="mb-3 text-2xl font-extrabold text-white">
+                {heading}
+              </h2>
+              {paragraphs.map((p, i) => (
+                <p key={i} className={i > 0 ? "mt-4" : ""}>
+                  {p}
+                </p>
+              ))}
+            </section>
+          ))}
 
-        <section className="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 sm:p-8">
-          <h2 className="mb-3 text-2xl font-extrabold text-white">Sources and verification</h2>
-          <ul className="list-disc space-y-3 pl-6">
-            <li>For rules, competition formats and official decisions, we prioritise the relevant governing body or competition organiser.</li>
-            <li>For club-specific events, line-ups and statements, we look for the club's official publication or a clearly attributed report.</li>
-            <li>Match statistics can differ between providers. When a figure is provider-specific, we identify the provider where practical instead of presenting it as a universal value.</li>
-            <li>Expected goals (xG) and other model-based metrics are estimates. They are not official scores, guarantees or proof that one team deserved to win.</li>
-            <li>If a claim or statistic cannot be verified, it should be omitted or clearly labelled as unavailable rather than invented.</li>
-          </ul>
-        </section>
-
-        <section className="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 sm:p-8">
-          <h2 className="mb-3 text-2xl font-extrabold text-white">Originality and attribution</h2>
-          <p>
-            Apex Sports aims to add explanation and context instead of copying another
-            publisher's article. External sources are linked when they support a factual
-            statement or provide the underlying statistics. Names, logos, photographs and
-            other third-party material remain the property of their respective owners;
-            a link does not imply endorsement or affiliation.
-          </p>
-        </section>
-
-        <section className="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 sm:p-8">
-          <h2 className="mb-3 text-2xl font-extrabold text-white">Corrections and updates</h2>
-          <p>
-            Football information can change, and mistakes can happen. If you find a wrong
-            score, statistic, link or explanation, please send the page URL and the details
-            of the issue. We will review the report and update the page when a correction
-            is supported by reliable evidence.
-          </p>
-          <p className="mt-4">
-            Contact: <a className="font-semibold text-green-500 underline hover:text-green-400" href="mailto:impeccablesports@gmail.com">impeccablesports@gmail.com</a>
-          </p>
-        </section>
-
-        <section className="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 sm:p-8">
-          <h2 className="mb-3 text-2xl font-extrabold text-white">Data limitations</h2>
-          <p>
-            Coverage depends on the competitions and data feeds available to Apex Sports.
-            Some matches or statistics may be delayed, incomplete or unavailable. We do not
-            claim to provide every competition, every event or an independent official record.
-            When data is missing, the page should communicate that limitation clearly.
-          </p>
-        </section>
-      </div>
-
-      <nav className="mt-10 flex flex-wrap gap-5" aria-label="Related pages">
-        <Link href="/about" className="font-semibold text-green-500 hover:text-green-400">About Apex Sports →</Link>
-        <Link href="/articles" className="font-semibold text-green-500 hover:text-green-400">Football guides →</Link>
-        <Link href="/contact" className="font-semibold text-green-500 hover:text-green-400">Contact and corrections →</Link>
-      </nav>
+          <section>
+            <h2 className="mb-3 text-2xl font-extrabold text-white">
+              Contact
+            </h2>
+            <p>
+              Send corrections, questions and feedback to{" "}
+              <a
+                href={`mailto:${EMAIL}`}
+                className="font-semibold text-green-500 underline"
+              >
+                {EMAIL}
+              </a>
+              . You can also read more{" "}
+              <Link href="/about" className="font-semibold text-green-500 underline">
+                about Apex Sports
+              </Link>{" "}
+              or visit the{" "}
+              <Link href="/contact" className="font-semibold text-green-500 underline">
+                contact page
+              </Link>
+              .
+            </p>
+          </section>
+        </div>
+      </article>
     </main>
   );
 }
