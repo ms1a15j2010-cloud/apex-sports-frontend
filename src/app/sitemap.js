@@ -42,11 +42,11 @@ const articleRoutes = [
   "/articles/football-fouls-cards-and-penalties-explained",
   "/articles/football-match-time-and-substitutions-explained",
   "/articles/football-clean-sheets-hat-tricks-and-fixtures-explained",
+  "/articles/football-formations-explained",
   "/articles/how-football-points-work",
   "/articles/how-football-league-standings-work",
   "/articles/how-to-read-football-fixtures-and-match-results",
   "/articles/how-football-goal-difference-works",
-  "/articles/what-is-a-football-formation",
 ];
 
 /* =====================================================
