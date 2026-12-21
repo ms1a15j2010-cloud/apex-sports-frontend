@@ -47,29 +47,19 @@ const articles = [
       "Learn how goal difference is calculated, why it matters in league tables, and how goals scored and conceded affect team rankings.",
   },
   {
-    title: "What Is a Clean Sheet in Football?",
-    href: "/articles/what-is-a-clean-sheet-in-football",
+    title: "Football Clean Sheets, Hat-Tricks and Fixtures Explained",
+    href: "/articles/football-clean-sheets-hat-tricks-and-fixtures-explained",
     description:
-      "Learn what a clean sheet means in football, how teams and goalkeepers earn one, and why clean sheets matter in match statistics.",
+      "What a clean sheet, a hat-trick and a fixture mean, what counts towards each, and why statistics providers can disagree.",
   },
-  {
-    title: "What Is a Football Fixture?",
-    href: "/articles/what-is-a-football-fixture",
-    description:
-      "Learn what a football fixture is, what information a fixture contains, and how fixtures help fans follow a team's upcoming matches.",
-  },
+  
   {
     title: "Football Match Time, Added Time, Extra Time and Substitutions Explained",
     href: "/articles/football-match-time-and-substitutions-explained",
     description:
       "How long a match lasts, how referees decide added time, when extra time and penalty shoot-outs are used, and how substitutions work.",
   },
-  {
-    title: "What Is a Hat-Trick in Football?",
-    href: "/articles/what-is-a-hat-trick-in-football",
-    description:
-      "Learn what a hat-trick means in football, how three-goal performances are recorded, and how hat-tricks differ from other scoring achievements.",
-  },
+  
   
   {
     title: "Football Fouls, Cards, Free Kicks and Penalties Explained",
@@ -275,7 +265,7 @@ export default function ArticlesPage() {
             <span className="mt-3 inline-block text-sm font-semibold text-green-500">Explore guides →</span>
           </Link>
 
-          <Link href="/articles/what-is-a-clean-sheet-in-football" className="rounded-xl border border-gray-800 bg-gray-900/50 p-4 no-underline transition hover:border-green-500">
+          <Link href="/articles/football-clean-sheets-hat-tricks-and-fixtures-explained" className="rounded-xl border border-gray-800 bg-gray-900/50 p-4 no-underline transition hover:border-green-500">
             <h3 className="font-bold text-white">Football Terms</h3>
             <p className="mt-1 text-sm leading-6 text-slate-400">
               Common terms used when following matches.
