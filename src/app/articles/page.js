@@ -173,66 +173,6 @@ export default function ArticlesPage() {
               Read the Matchweek 9 review →
             </Link>
           </article>
-          <article className="rounded-xl border border-gray-800 bg-gray-900/50 p-5">
-            <h3 className="text-lg font-bold text-white">
-              <Link href="/articles/hull-city-brentford-match-analysis-october-25-2026" className="hover:text-green-400">
-                Hull City vs Brentford: Match Analysis
-              </Link>
-            </h3>
-            <p className="mt-2 text-sm leading-6 text-slate-400">
-              Examine the 1-1 draw through the key goals, chance quality and
-              match statistics.
-            </p>
-            <Link href="/articles/hull-city-brentford-match-analysis-october-25-2026" className="mt-3 inline-block font-semibold text-green-500 hover:text-green-400">Read analysis →</Link>
-          </article>
-          <article className="rounded-xl border border-gray-800 bg-gray-900/50 p-5">
-            <h3 className="text-lg font-bold text-white">
-              <Link href="/articles/sunderland-leeds-match-analysis-october-25-2026" className="hover:text-green-400">
-                Sunderland vs Leeds United: Match Analysis
-              </Link>
-            </h3>
-            <p className="mt-2 text-sm leading-6 text-slate-400">
-              Explore how chances, goalkeeper interventions and expected goals
-              shaped a scoreless draw.
-            </p>
-            <Link href="/articles/sunderland-leeds-match-analysis-october-25-2026" className="mt-3 inline-block font-semibold text-green-500 hover:text-green-400">Read analysis →</Link>
-          </article>
-          <article className="rounded-xl border border-gray-800 bg-gray-900/50 p-5">
-            <h3 className="text-lg font-bold text-white">
-              <Link href="/articles/liverpool-brighton-match-analysis-october-25-2026" className="hover:text-green-400">
-                Liverpool vs Brighton: Match Analysis
-              </Link>
-            </h3>
-            <p className="mt-2 text-sm leading-6 text-slate-400">
-              Compare the match statistics with the events and chances that
-              influenced the contest.
-            </p>
-            <Link href="/articles/liverpool-brighton-match-analysis-october-25-2026" className="mt-3 inline-block font-semibold text-green-500 hover:text-green-400">Read analysis →</Link>
-          </article>
-          <article className="rounded-xl border border-gray-800 bg-gray-900/50 p-5">
-            <h3 className="text-lg font-bold text-white">
-              <Link href="/articles/manchester-united-bournemouth-match-analysis-october-25-2026" className="hover:text-green-400">
-                Manchester United vs Bournemouth: Match Analysis
-              </Link>
-            </h3>
-            <p className="mt-2 text-sm leading-6 text-slate-400">
-              Review the match narrative alongside the available performance
-              indicators and key moments.
-            </p>
-            <Link href="/articles/manchester-united-bournemouth-match-analysis-october-25-2026" className="mt-3 inline-block font-semibold text-green-500 hover:text-green-400">Read analysis →</Link>
-          </article>
-          <article className="rounded-xl border border-gray-800 bg-gray-900/50 p-5">
-            <h3 className="text-lg font-bold text-white">
-              <Link href="/articles/crystal-palace-newcastle-match-analysis-october-25-2026" className="hover:text-green-400">
-                Crystal Palace vs Newcastle: Match Analysis
-              </Link>
-            </h3>
-            <p className="mt-2 text-sm leading-6 text-slate-400">
-              Read a focused review of the match's important moments and
-              statistical context.
-            </p>
-            <Link href="/articles/crystal-palace-newcastle-match-analysis-october-25-2026" className="mt-3 inline-block font-semibold text-green-500 hover:text-green-400">Read analysis →</Link>
-          </article>
         </div>
       </section>
 
