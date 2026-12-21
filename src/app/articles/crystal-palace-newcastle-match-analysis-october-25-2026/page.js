@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 export const metadata = {
+  robots: { index: false, follow: true },
   title: "Crystal Palace 0-2 Newcastle: Match Analysis | Apex Sports",
   description: "A statistical review of Newcastle's 2-0 win at Crystal Palace on 25 October 2026, with goals, shots, expected goals and possession.",
   alternates: { canonical: "https://apex-sports-frontend.vercel.app/articles/crystal-palace-newcastle-match-analysis-october-25-2026" },

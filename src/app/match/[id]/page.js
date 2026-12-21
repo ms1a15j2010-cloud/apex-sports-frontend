@@ -5,6 +5,7 @@ const API =
   "https://apex-sports-backend.vercel.app";
 
 export const metadata = {
+  robots: { index: false, follow: true },
   title: "Football Match Center | Apex Sports",
   description:
     "Match details, score, goals, teams and available match information from Apex Sports.",

@@ -47,101 +47,46 @@ const articles = [
       "Learn how goal difference is calculated, why it matters in league tables, and how goals scored and conceded affect team rankings.",
   },
   {
-    title: "What Is a Clean Sheet in Football?",
-    href: "/articles/what-is-a-clean-sheet-in-football",
+    title: "Football Clean Sheets, Hat-Tricks and Fixtures Explained",
+    href: "/articles/football-clean-sheets-hat-tricks-and-fixtures-explained",
     description:
-      "Learn what a clean sheet means in football, how teams and goalkeepers earn one, and why clean sheets matter in match statistics.",
+      "What a clean sheet, a hat-trick and a fixture mean, what counts towards each, and why statistics providers can disagree.",
+  },
+  
+  {
+    title: "Football Match Time, Added Time, Extra Time and Substitutions Explained",
+    href: "/articles/football-match-time-and-substitutions-explained",
+    description:
+      "How long a match lasts, how referees decide added time, when extra time and penalty shoot-outs are used, and how substitutions work.",
+  },
+  
+  
+  {
+    title: "Football Fouls, Cards, Free Kicks and Penalties Explained",
+    href: "/articles/football-fouls-cards-and-penalties-explained",
+    description:
+      "How fouls are judged, when yellow and red cards are shown, how direct and indirect free kicks differ, and how penalties work.",
   },
   {
-    title: "What Is a Football Fixture?",
-    href: "/articles/what-is-a-football-fixture",
+    title: "Football Restarts and Offside Explained",
+    href: "/articles/football-restarts-and-offside-explained",
     description:
-      "Learn what a football fixture is, what information a fixture contains, and how fixtures help fans follow a team's upcoming matches.",
+      "How throw-ins, goal kicks and corner kicks work, and how the offside rule is applied, with worked examples.",
   },
-  {
-    title: "What Is Added Time in Football?",
-    href: "/articles/what-is-added-time-in-football",
-    description:
-      "Learn what added time means, why referees add minutes to each half, and how stoppages affect the end of a football match.",
-  },
-  {
-    title: "What Is a Hat-Trick in Football?",
-    href: "/articles/what-is-a-hat-trick-in-football",
-    description:
-      "Learn what a hat-trick means in football, how three-goal performances are recorded, and how hat-tricks differ from other scoring achievements.",
-  },
-  {
-    title: "What Is a Penalty Kick in Football?",
-    href: "/articles/what-is-a-penalty-kick-in-football",
-    description:
-      "Learn when a penalty kick is awarded, how the penalty is taken, and what can happen during a football penalty.",
-  },
-  {
-    title: "What Is a Free Kick in Football?",
-    href: "/articles/what-is-a-free-kick-in-football",
-    description:
-      "Learn what a free kick is, the difference between direct and indirect free kicks, and how free kicks are taken during a match.",
-  },
-  {
-    title: "What Is a Corner Kick in Football?",
-    href: "/articles/what-is-a-corner-kick-in-football",
-    description:
-      "Learn when a corner kick is awarded, how it is taken, and why corners can create important attacking opportunities.",
-  },
-  {
-    title: "What Is Offside in Football?",
-    href: "/articles/what-is-offside-in-football",
-    description:
-      "Learn the basic offside rule, when a player is considered offside, and how offside decisions affect attacking plays.",
-  },
-  {
-    title: "What Is a Goal Kick in Football?",
-    href: "/articles/what-is-a-goal-kick-in-football",
-    description:
-      "Learn when a goal kick is awarded, how it is taken, and how it differs from a corner kick and other restarts.",
-  },
-  {
-    title: "What Is a Throw-In in Football?",
-    href: "/articles/what-is-a-throw-in-in-football",
-    description:
-      "Learn when a throw-in is awarded, how players must take it, and the basic rules governing this common restart.",
-  },
-  {
-    title: "What Is Handball in Football?",
-    href: "/articles/what-is-handball-in-football",
-    description:
-      "Learn the basic handball rule in football, why referees may award a free kick or penalty, and how handball decisions are made.",
-  },
-  {
-    title: "What Is a Yellow Card in Football?",
-    href: "/articles/what-is-a-yellow-card-in-football",
-    description:
-      "Learn what a yellow card means, why players receive cautions, and how yellow-card accumulation can affect players and matches.",
-  },
-  {
-    title: "What Is a Red Card in Football?",
-    href: "/articles/what-is-a-red-card-in-football",
-    description:
-      "Learn what a red card means, why a player can be sent off, and what happens to a team after a dismissal.",
-  },
-  {
-    title: "What Is a Substitution in Football?",
-    href: "/articles/what-is-a-substitution-in-football",
-    description:
-      "Learn how football substitutions work, why managers make changes, and how substitutions can affect tactics and match strategy.",
-  },
+  
+  
+  
+  
+  
+  
+  
   {
     title: "What Is a Football Formation?",
     href: "/articles/what-is-a-football-formation",
     description:
       "Learn what football formations mean and how systems such as 4-4-2, 4-3-3, 4-2-3-1 and 3-5-2 organize players on the pitch.",
   },
-  {
-    title: "What Is Extra Time in Football?",
-    href: "/articles/what-is-extra-time-in-football",
-    description:
-      "Learn when extra time is used, how the two 15-minute periods work, and what happens if a knockout match remains level after extra time.",
-  },
+  
 ];
 
 export default function ArticlesPage() {
@@ -312,7 +257,7 @@ export default function ArticlesPage() {
             <span className="mt-3 inline-block text-sm font-semibold text-green-500">Explore guides →</span>
           </Link>
 
-          <Link href="/articles/what-is-offside-in-football" className="rounded-xl border border-gray-800 bg-gray-900/50 p-4 no-underline transition hover:border-green-500">
+          <Link href="/articles/football-restarts-and-offside-explained" className="rounded-xl border border-gray-800 bg-gray-900/50 p-4 no-underline transition hover:border-green-500">
             <h3 className="font-bold text-white">Match Rules</h3>
             <p className="mt-1 text-sm leading-6 text-slate-400">
               Offside, handball, cards and restarts.
@@ -320,7 +265,7 @@ export default function ArticlesPage() {
             <span className="mt-3 inline-block text-sm font-semibold text-green-500">Explore guides →</span>
           </Link>
 
-          <Link href="/articles/what-is-a-clean-sheet-in-football" className="rounded-xl border border-gray-800 bg-gray-900/50 p-4 no-underline transition hover:border-green-500">
+          <Link href="/articles/football-clean-sheets-hat-tricks-and-fixtures-explained" className="rounded-xl border border-gray-800 bg-gray-900/50 p-4 no-underline transition hover:border-green-500">
             <h3 className="font-bold text-white">Football Terms</h3>
             <p className="mt-1 text-sm leading-6 text-slate-400">
               Common terms used when following matches.

@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 export const metadata = {
+  robots: { index: false, follow: true },
   title: "Sunderland 0-0 Leeds United: Match Analysis | Apex Sports",
   description: "Review Sunderland 0-0 Leeds United on 25 October 2026 through shots, expected goals, key chances and the limits of match statistics.",
   alternates: { canonical: "https://apex-sports-frontend.vercel.app/articles/sunderland-leeds-match-analysis-october-25-2026" },

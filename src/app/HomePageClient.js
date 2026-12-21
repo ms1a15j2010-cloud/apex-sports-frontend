@@ -514,46 +514,32 @@ export default function HomePage({ initialData }) {
             </a>
 
             <a
-              href="/articles/what-is-offside-in-football"
+              href="/articles/football-restarts-and-offside-explained"
               className="rounded-xl border border-slate-800 bg-slate-950 p-5 transition hover:border-green-500"
             >
               <h3 className="mb-2 font-semibold text-white">
-                What Is Offside in Football?
+                Football Restarts and Offside Explained
               </h3>
 
               <p className="text-sm leading-6 text-slate-400">
-                Learn the basic offside rule and how offside
-                decisions affect attacking plays.
+                Learn how throw-ins, goal kicks, corners and the offside rule work.
               </p>
             </a>
 
             <a
-              href="/articles/what-is-a-penalty-kick-in-football"
+              href="/articles/football-fouls-cards-and-penalties-explained"
               className="rounded-xl border border-slate-800 bg-slate-950 p-5 transition hover:border-green-500"
             >
               <h3 className="mb-2 font-semibold text-white">
-                What Is a Penalty Kick in Football?
+                Fouls, Cards and Penalties Explained
               </h3>
 
               <p className="text-sm leading-6 text-slate-400">
-                Learn when penalties are awarded and how
-                penalty kicks work.
+                Learn how fouls, yellow and red cards, free kicks and penalties work.
               </p>
             </a>
 
-            <a
-              href="/articles/what-is-a-yellow-card-in-football"
-              className="rounded-xl border border-slate-800 bg-slate-950 p-5 transition hover:border-green-500"
-            >
-              <h3 className="mb-2 font-semibold text-white">
-                What Is a Yellow Card in Football?
-              </h3>
-
-              <p className="text-sm leading-6 text-slate-400">
-                Learn why referees give yellow cards and how
-                cautions affect players.
-              </p>
-            </a>
+            
 
             <a
               href="/articles/what-is-a-football-formation"

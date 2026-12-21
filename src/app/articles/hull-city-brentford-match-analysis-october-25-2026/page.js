@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 export const metadata = {
+  robots: { index: false, follow: true },
   title: "Hull City 1-1 Brentford: Match Analysis | Apex Sports",
   description: "A data-led review of Hull City 1-1 Brentford on 25 October 2026, including goals, possession, shots and expected goals.",
   alternates: { canonical: "https://apex-sports-frontend.vercel.app/articles/hull-city-brentford-match-analysis-october-25-2026" },

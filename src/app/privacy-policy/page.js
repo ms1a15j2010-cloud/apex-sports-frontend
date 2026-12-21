@@ -171,10 +171,10 @@ export default function PrivacyPolicy() {
           </p>
 
           <a
-            href="mailto:impeccablesports@gmail.com"
+            href="mailto:apexsports.contact1@gmail.com"
             className="mt-3 inline-block font-semibold text-green-500 transition hover:text-green-400"
           >
-            impeccablesports@gmail.com
+            apexsports.contact1@gmail.com
           </a>
         </article>
       </section>
