@@ -81,10 +81,10 @@ const articles = [
   
   
   {
-    title: "What Is a Football Formation?",
-    href: "/articles/what-is-a-football-formation",
+    title: "Football Formations Explained: 4-4-2, 4-3-3, 4-2-3-1 and 3-5-2",
+    href: "/articles/football-formations-explained",
     description:
-      "Learn what football formations mean and how systems such as 4-4-2, 4-3-3, 4-2-3-1 and 3-5-2 organize players on the pitch.",
+      "How to read a formation, how the most common shapes work with pitch diagrams, and why a team’s shape changes during a match.",
   },
   
 ];

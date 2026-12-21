@@ -542,16 +542,15 @@ export default function HomePage({ initialData }) {
             
 
             <a
-              href="/articles/what-is-a-football-formation"
+              href="/articles/football-formations-explained"
               className="rounded-xl border border-slate-800 bg-slate-950 p-5 transition hover:border-green-500"
             >
               <h3 className="mb-2 font-semibold text-white">
-                What Is a Football Formation?
+                Football Formations Explained
               </h3>
 
               <p className="text-sm leading-6 text-slate-400">
-                Learn how formations such as 4-4-2 and 4-3-3
-                organize players on the pitch.
+                Learn how 4-4-2, 4-3-3, 4-2-3-1 and 3-5-2 work.
               </p>
             </a>
 
