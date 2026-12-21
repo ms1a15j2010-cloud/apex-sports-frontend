@@ -40,17 +40,15 @@ const articleRoutes = [
   "/articles/how-to-read-football-match-statistics",
   "/articles/football-restarts-and-offside-explained",
   "/articles/football-fouls-cards-and-penalties-explained",
+  "/articles/football-match-time-and-substitutions-explained",
   "/articles/how-football-points-work",
   "/articles/how-football-league-standings-work",
   "/articles/how-to-read-football-fixtures-and-match-results",
   "/articles/how-football-goal-difference-works",
   "/articles/what-is-a-clean-sheet-in-football",
   "/articles/what-is-a-football-fixture",
-  "/articles/what-is-added-time-in-football",
   "/articles/what-is-a-hat-trick-in-football",
-  "/articles/what-is-a-substitution-in-football",
   "/articles/what-is-a-football-formation",
-  "/articles/what-is-extra-time-in-football",
 ];
 
 /* =====================================================

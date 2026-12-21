@@ -59,10 +59,10 @@ const articles = [
       "Learn what a football fixture is, what information a fixture contains, and how fixtures help fans follow a team's upcoming matches.",
   },
   {
-    title: "What Is Added Time in Football?",
-    href: "/articles/what-is-added-time-in-football",
+    title: "Football Match Time, Added Time, Extra Time and Substitutions Explained",
+    href: "/articles/football-match-time-and-substitutions-explained",
     description:
-      "Learn what added time means, why referees add minutes to each half, and how stoppages affect the end of a football match.",
+      "How long a match lasts, how referees decide added time, when extra time and penalty shoot-outs are used, and how substitutions work.",
   },
   {
     title: "What Is a Hat-Trick in Football?",
@@ -89,24 +89,14 @@ const articles = [
   
   
   
-  {
-    title: "What Is a Substitution in Football?",
-    href: "/articles/what-is-a-substitution-in-football",
-    description:
-      "Learn how football substitutions work, why managers make changes, and how substitutions can affect tactics and match strategy.",
-  },
+  
   {
     title: "What Is a Football Formation?",
     href: "/articles/what-is-a-football-formation",
     description:
       "Learn what football formations mean and how systems such as 4-4-2, 4-3-3, 4-2-3-1 and 3-5-2 organize players on the pitch.",
   },
-  {
-    title: "What Is Extra Time in Football?",
-    href: "/articles/what-is-extra-time-in-football",
-    description:
-      "Learn when extra time is used, how the two 15-minute periods work, and what happens if a knockout match remains level after extra time.",
-  },
+  
 ];
 
 export default function ArticlesPage() {
